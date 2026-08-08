@@ -9,6 +9,8 @@ SRC = \
 	operations/swap.c \
 	operations/push.c \
 	operations/rotate.c \
+	operations/reverse_rotate.c \
+	sort/sort_utils.c \
 
 LIBFT = ./libft/libft.a
 

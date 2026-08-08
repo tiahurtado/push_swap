@@ -6,7 +6,7 @@
 /*   By: sehurtad <sehurtad@student.42barcelona.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/27 17:55:18 by sehurtad          #+#    #+#             */
-/*   Updated: 2026/08/06 18:47:16 by sehurtad         ###   ########.fr       */
+/*   Updated: 2026/08/08 17:18:57 by sehurtad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,21 +36,19 @@ int	swap(t_stack *stack)
 	return (1);
 }
 
-void	sa(t_stack *a)
+int	sa(t_stack *a)
 {
-	if (swap(a) == 1)
-		write(1, "sa\n", 3);
+	return (swap(a));
 }
 
-void	sb(t_stack *b)
+int	sb(t_stack *b)
 {
-	if (swap(b) == 1)
-		write(1, "sb\n", 3);
+	return (swap(b));
 }
 
 void	ss(t_stack *a, t_stack *b)
 {
-	int a_swap;
+	int	a_swap;
 	int	b_swap;
 
 	a_swap = swap(a);

@@ -34,9 +34,28 @@ t_node	*new_node(int value);
 void	add_back(t_stack *stack, t_node *new);
 void	clear_stack(t_stack *stack);
 t_stack	create_stack(int argc, char **argv);
-int	swap(t_stack *stack);
-int ft_atoi(const char *str);
-int	rotate(t_stack *stack);
 
+int		swap(t_stack *stack);
+int		sa(t_stack *a);
+int		sb(t_stack *a);
+void	ss(t_stack *a, t_stack *b);
+
+int		ft_atoi(const char *str);
+
+int		rotate(t_stack *stack);
+int		ra(t_stack *a);
+int		rb(t_stack *b);
+void	rr(t_stack *a, t_stack *b);
+
+int		push(t_stack *src, t_stack *dst);
+int		pa(t_stack *a, t_stack *b);
+int		pb(t_stack *a, t_stack *b);
+
+int		reverse_rotate(t_stack *stack);
+int		rra(t_stack *a);
+int		rrb(t_stack *b);
+void	rrr(t_stack *a, t_stack *b);
+
+int is_sorted(t_stack *stack);
 
 #endif
